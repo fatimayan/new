@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-items: center;
+    background-color: #e9eaee;
+
+}
+.cardone{
+    margin-left: 1rem;
+    width: 40%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.cardimg{
+    border-radius: 30px;
+    padding: 0.5rem;
+}
+.content{
+    padding: 0.5rem 1rem;
+}
+.mainavatar{
+    display: flex;
+    align-items: center;
+    margin-top: 2rem;
+    gap: 5px;
+}
+.mainavatar div p{
+    color:rgb(83, 83, 83);
+    font-size: 10px;
+}
+.mainavatar div h4{
+    font-size: 13px;
+}
+.avatar{
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+}
+.cardtwo{
+    margin-left: 1rem;
+    width: 40%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px; 
+}
+.cardthree{
+     margin-left: 1rem;
+    width: 40%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
